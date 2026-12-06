@@ -1052,5 +1052,519 @@
     ]
    ]
   }
+ },
+ "mr": {
+  "title": "November marketing report",
+  "period": "1–30 November 2026",
+  "sub": "Results across email, Google Ads, social media and the website, compared with October.",
+  "headline": [
+   [
+    "47.5K",
+    "Ad clicks",
+    "▲ 1.4K vs October"
+   ],
+   [
+    "1.17M",
+    "Ad impressions",
+    "▲ 201K vs October"
+   ],
+   [
+    "729",
+    "Search clicks",
+    "▼ 62 vs October"
+   ],
+   [
+    "12.7%",
+    "Best email open rate",
+    "Construction sector"
+   ]
+  ],
+  "highlights": [
+   "Google Ads: SAR 6,333 spend · 47.5K clicks at SAR 0.13 average CPC (down from SAR 0.24)",
+   "3 sector email campaigns sent on 22 November: hotels, factories and construction",
+   "Follow-up meeting with the Google account manager to update the ads",
+   "WhatsApp and call tracking fixed and linked through Google Tag Manager; all conversion goals active",
+   "Infographic video “+45,000 meals daily” published on all platforms",
+   "ChatGPT Ads launched on 29 November with two campaigns (Traffic and Reach)"
+  ],
+  "repTitle": "At a glance",
+  "reputation": [
+   [
+    "SAR 0.13",
+    "Avg. cost per click"
+   ],
+   [
+    "3.9%",
+    "Organic click-through rate"
+   ],
+   [
+    "3",
+    "Email sectors reached"
+   ]
+  ],
+  "work": [
+   [
+    "🖼️",
+    "Social media posts",
+    6
+   ],
+   [
+    "🎬",
+    "Infographic video",
+    1
+   ],
+   [
+    "✉️",
+    "Email designs",
+    3
+   ],
+   [
+    "📄",
+    "Company profile · new cover",
+    1
+   ],
+   [
+    "🏢",
+    "Office branding directions",
+    3
+   ]
+  ],
+  "email": {
+   "color": "#C9A227",
+   "aim": "Three Mailchimp sector campaigns · sent 22 November.",
+   "kpis": [
+    [
+     "3",
+     "sectors"
+    ],
+    [
+     "22 Nov",
+     "send date"
+    ],
+    [
+     "12.7%",
+     "best open rate"
+    ],
+    [
+     "2.2%",
+     "best click rate"
+    ]
+   ],
+   "sectors": [
+    [
+     "Hotels",
+     "474",
+     "101",
+     "9.1%"
+    ],
+    [
+     "Factories",
+     "1,218",
+     "236",
+     "10.5%"
+    ],
+    [
+     "Construction",
+     "511",
+     "126",
+     "12.7%"
+    ]
+   ],
+   "shead": [
+    "Campaign",
+    "Open rate",
+    "Click rate",
+    "Delivered",
+    "Total opens"
+   ],
+   "sends": [
+    [
+     "Catering Solutions for Hotels",
+     "9.1%",
+     "0.42%",
+     "474 (99%)",
+     "101"
+    ],
+    [
+     "Quality Meals. Stronger Teams",
+     "10.5%",
+     "1.1%",
+     "1,218 (99%)",
+     "236"
+    ],
+    [
+     "Quality Catering for Construction Teams",
+     "12.7%",
+     "2.2%",
+     "511 (97.7%)",
+     "126"
+    ]
+   ],
+   "img": [
+    "n_e1.jpg"
+   ],
+   "designs": [
+    "n_e1.jpg",
+    "n_e2.jpg",
+    "n_e3.jpg"
+   ],
+   "extra": [
+    [
+     "Mailchimp results by campaign",
+     [
+      "n_m1.jpg",
+      "n_m2.jpg",
+      "n_m3.jpg"
+     ],
+     "g3"
+    ]
+   ]
+  },
+  "gads": {
+   "color": "#4285F4",
+   "aim": "Overview for 1–30 November.",
+   "kpis": [
+    [
+     "SAR 6,333",
+     "total spend"
+    ],
+    [
+     "47.5K",
+     "clicks"
+    ],
+    [
+     "1.17M",
+     "impressions"
+    ],
+    [
+     "SAR 0.13",
+     "avg. CPC"
+    ]
+   ],
+   "campaigns": [
+    [
+     "Performance Max-5",
+     "Performance Max",
+     "SAR 80/day",
+     "Eligible",
+     "324,118",
+     "33,935",
+     "10.47%",
+     "SAR 0.06",
+     "—"
+    ],
+    [
+     "New Year 2026 campaign",
+     "Search",
+     "SAR 80/day",
+     "Limited by budget",
+     "3,645",
+     "421",
+     "11.55%",
+     "SAR 5.27",
+     "—"
+    ],
+    [
+     "Lead Gen",
+     "Performance Max",
+     "SAR 70/day",
+     "Eligible",
+     "842,544",
+     "100,597",
+     "11.94%",
+     "SAR 0.02",
+     "—"
+    ]
+   ],
+   "goals": [
+    [
+     "👥",
+     "Contact",
+     "26 campaigns",
+     "2 actions"
+    ],
+    [
+     "💬",
+     "WhatsApp button",
+     "Website",
+     "Active"
+    ],
+    [
+     "📞",
+     "Phone number click",
+     "Website",
+     "Active"
+    ]
+   ],
+   "actions": [
+    "Ads update and optimisation meeting with the Google account manager",
+    "All conversion goals checked and confirmed as linked and active",
+    "WhatsApp and call tracking fixed and linked through Google Tag Manager, with the technical team",
+    "Haraj listings updated"
+   ],
+   "rec": "Raise the budget of the campaign with the most conversions.",
+   "img": [
+    "n_gads.jpg"
+   ],
+   "haraj": "n_haraj.jpg",
+   "extra": [
+    [
+     "Top keywords",
+     [
+      "n_kw.jpg"
+     ],
+     "g1"
+    ],
+    [
+     "Meeting with the Google account manager",
+     [
+      "n_meet1.jpg",
+      "n_meet2.jpg"
+     ],
+     "g2"
+    ],
+    [
+     "Conversion goals linked and active",
+     [
+      "n_goals.jpg"
+     ],
+     "g1"
+    ]
+   ]
+  },
+  "social": {
+   "color": "#E97A2E",
+   "aim": "New-style designs for November and the infographic video published on all platforms.",
+   "extra": [
+    [
+     "Infographic video · all platforms",
+     [
+      "n_info.jpg"
+     ],
+     "g1"
+    ]
+   ],
+   "posts": [],
+   "dnum": "02",
+   "dtitle": "November designs",
+   "designs": [
+    "p1.jpg",
+    "p2.jpg",
+    "p3.jpg",
+    "p4.jpg",
+    "p5.jpg",
+    "p6.jpg"
+   ]
+  },
+  "seo": {
+   "color": "#2E8B6F",
+   "aim": "Google Search Console · November vs October.",
+   "ctitle": "Organic search · Nov vs Oct",
+   "cols": [
+    "November",
+    "October"
+   ],
+   "compare": [
+    [
+     "Clicks",
+     "729",
+     "791",
+     1
+    ],
+    [
+     "Impressions",
+     "18.5K",
+     "26.9K",
+     1
+    ],
+    [
+     "CTR",
+     "3.9%",
+     "2.9%",
+     1
+    ],
+    [
+     "Avg. position",
+     "10",
+     "7.4",
+     -1
+    ]
+   ],
+   "q3": [
+    [
+     "2.4K",
+     "clicks"
+    ],
+    [
+     "69K",
+     "impressions"
+    ],
+    [
+     "3.5%",
+     "CTR"
+    ],
+    [
+     "8.4",
+     "avg. position"
+    ]
+   ],
+   "qhead": [
+    "Query",
+    "Clicks",
+    "Impressions",
+    "CTR"
+   ],
+   "queries": [
+    [
+     "almays catering solutions",
+     91,
+     532,
+     "17.1%"
+    ],
+    [
+     "almays catering",
+     63,
+     220,
+     "28.6%"
+    ],
+    [
+     "شركة الميس",
+     44,
+     115,
+     "38.3%"
+    ],
+    [
+     "الميس",
+     39,
+     "1,042",
+     "3.7%"
+    ],
+    [
+     "شركة الميس للتموين والإعاشة",
+     29,
+     81,
+     "35.8%"
+    ],
+    [
+     "وظائف شركات الإعاشة بالسعودية",
+     26,
+     171,
+     "15.2%"
+    ],
+    [
+     "شركة الميس الرائدة",
+     26,
+     136,
+     "19.1%"
+    ],
+    [
+     "almays",
+     23,
+     437,
+     "5.3%"
+    ],
+    [
+     "توظيف شركات الإعاشة",
+     22,
+     198,
+     "11.1%"
+    ],
+    [
+     "دليل شركات الإعاشة والأغذية بالسعودية",
+     17,
+     412,
+     "4.1%"
+    ]
+   ],
+   "pages": [
+    [
+     "/ (home)",
+     432,
+     "11,294"
+    ],
+    [
+     "/en/home",
+     344,
+     "5,117"
+    ],
+    [
+     "/التوظيف",
+     308,
+     "3,439"
+    ],
+    [
+     "/شركة-إعاشة-وتغذية-في-السعودية",
+     147,
+     "5,626"
+    ],
+    [
+     "/شركات-التموين-والاعاشة-بالرياض",
+     141,
+     "5,267"
+    ],
+    [
+     "/projects/المطبخ-المركزي-في-المدينة-المنورة",
+     100,
+     "2,458"
+    ],
+    [
+     "/en/careers",
+     75,
+     "1,721"
+    ],
+    [
+     "/شركة-إعاشة-في-الرياض",
+     72,
+     "3,483"
+    ],
+    [
+     "/en/projects/riyadh-central-kitchen",
+     69,
+     "6,427"
+    ],
+    [
+     "/en/projects/al-madinah-central-kitchen",
+     56,
+     "1,396"
+    ]
+   ],
+   "insight": "Strong brand visibility: “الميس” brings the most impressions, while “almays catering solutions” and “شركة الميس للتموين والإعاشة” get high click rates.",
+   "ai": "Google’s AI overview for “أفضل شركة اعاشة” names Al Mays first among the leading catering companies in Saudi Arabia, citing 45,000 meals a day from its central kitchens.",
+   "img": [
+    "n_gsc.jpg"
+   ],
+   "aiimg": "n_ai.jpg",
+   "extra": [
+    [
+     "Brand search results",
+     [
+      "n_search2.jpg"
+     ],
+     "g1"
+    ]
+   ]
+  },
+  "next": [
+   [
+    "Google Ads",
+    "Raise the budget of the campaign with the most conversions and keep the follow-up with the Google account manager."
+   ],
+   [
+    "Email",
+    "Keep weekly sector campaigns in December (8, 15 and 22 Dec); construction performed best (12.7% open rate)."
+   ],
+   [
+    "Social",
+    "Weekly posts every Sunday on Instagram and LinkedIn, daily stories and the motion video."
+   ],
+   [
+    "Website & SEO",
+    "Recover impressions and average position with better titles and descriptions on the top pages; keep Haraj listings updated."
+   ],
+   [
+    "ChatGPT & WhatsApp",
+    "Review the first results of the ChatGPT campaigns launched on 29 November and activate WhatsApp Business."
+   ]
+  ]
  }
 }
