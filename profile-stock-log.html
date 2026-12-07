@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al Mays · Profile inventory</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+:root{--lime:#A9C47F;--beige:#D7D2CB;--ink:#F2F5EF;--mut:rgba(242,245,239,.62)}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);min-height:100vh;padding:28px;
+ background:radial-gradient(40% 45% at 85% 5%,rgba(198,230,140,.55),transparent 70%),radial-gradient(40% 50% at 5% 15%,rgba(84,150,122,.85),transparent 72%),radial-gradient(40% 46% at 70% 100%,rgba(232,224,210,.3),transparent 70%),linear-gradient(160deg,#1E3A31,#152821 50%,#1A2E26);background-attachment:fixed}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.g{border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.04));backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 18px 44px rgba(0,0,0,.28)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px}
+.eb{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--beige)}
+h1{margin:4px 0 0;font-size:26px}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.b{all:unset;cursor:pointer;font-size:13px;font-weight:700;padding:9px 14px;border-radius:99px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2)}
+.b.p{background:linear-gradient(135deg,var(--beige),var(--lime));color:#13221D;border-color:transparent;box-shadow:0 0 18px rgba(169,196,127,.4)}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.k{padding:16px 20px}.k small{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.k b{display:block;font-size:34px;font-weight:800;margin-top:6px}.k.av b{background:linear-gradient(90deg,#fff,var(--beige),var(--lime));-webkit-background-clip:text;color:transparent}
+.bar{height:8px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--beige))}
+.tb{padding:8px 8px 12px}
+.tbh{display:flex;justify-content:space-between;align-items:center;padding:12px 14px}
+.tbh h3{margin:0;font-size:16px}.tbh select{font:inherit;font-size:13px;color:var(--ink);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:7px 10px}
+.tbh select option{color:#13221D}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.12)}
+td{padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.07)}
+td.q{font-weight:800;text-align:right}th.q{text-align:right}
+tr.new td{animation:hl 2.5s ease}@keyframes hl{from{background:rgba(169,196,127,.3)}to{background:transparent}}
+.tag{font-size:12px;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.08)}
+.empty{padding:30px;text-align:center;color:var(--mut)}
+.sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;padding:0 14px 14px}
+.sum div{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);font-size:13px}.sum b{display:block;font-size:18px}
+.gate{padding:40px;text-align:center}
+@media(max-width:800px){.kp{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="wrap">
+<div class="g hd"><div><div class="eb">Marketing · Inventory</div><h1>Printed company profile</h1></div>
+ <div class="btns"><button class="b" id="cp">Copy form link</button><button class="b" id="add">+ Add stock</button><button class="b p" id="csv">Export CSV</button></div></div>
+<div id="app">
+<div class="kp"><div class="g k"><small>Printed</small><b id="tot">—</b></div><div class="g k"><small>Given out</small><b id="out">—</b></div><div class="g k av"><small>Available</small><b id="rem">—</b><div class="bar"><i id="bar" style="width:0"></i></div></div><div class="g k"><small>Entries</small><b id="cnt">—</b></div></div>
+<div class="g tb" style="margin-top:16px"><div class="tbh"><h3>By department</h3></div><div class="sum" id="sum"></div>
+ <div class="tbh"><h3>Log</h3><select id="flt"><option value="">All departments</option></select></div>
+ <table><thead><tr><th>Date</th><th>Name</th><th>Department</th><th class="q">Copies</th></tr></thead><tbody id="rows"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody></table></div>
+</div></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="config.js"></script>
+<script>
+(function(){
+ const $=id=>document.getElementById(id), esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const FORM=location.origin+location.pathname.replace(/profile-stock-log\.html$/,'profile-stock.html');
+ let rows=[],stock={},seen=new Set(),first=true;
+ const fmt=d=>d?d.toLocaleString('en-GB',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'—';
+ function render(){
+  const t=stock.total|0,r=stock.remaining|0,out=rows.reduce((a,x)=>a+(x.qty|0),0);
+  $('tot').textContent=t;$('rem').textContent=r;$('out').textContent=out;$('cnt').textContent=rows.length;$('bar').style.width=(t?r/t*100:0)+'%';
+  const deps={};rows.forEach(x=>{const k=x.dept||'—';deps[k]=(deps[k]||0)+(x.qty|0)});
+  $('sum').innerHTML=Object.entries(deps).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div>${esc(k)}<b>${v}</b></div>`).join('')||'<div>No entries yet</div>';
+  const f=$('flt'),cur=f.value;f.innerHTML='<option value="">All departments</option>'+Object.keys(deps).sort().map(k=>`<option${k===cur?' selected':''}>${esc(k)}</option>`).join('');
+  const list=rows.filter(x=>!cur||(x.dept||'—')===cur);
+  $('rows').innerHTML=list.length?list.map(x=>`<tr class="${!first&&!seen.has(x.id)?'new':''}"><td>${fmt(x.at)}</td><td>${esc(x.name)}</td><td><span class="tag">${esc(x.dept||'—')}</span></td><td class="q">${x.qty|0}</td></tr>`).join(''):'<tr><td colspan="4" class="empty">No copies recorded yet.</td></tr>';
+  rows.forEach(x=>seen.add(x.id));first=false;
+ }
+ window.__render=(st,rs)=>{stock=st;rows=rs;render();};
+ if(!window.firebase||!window.ALMAYS_CONFIG) return;
+ firebase.initializeApp(window.ALMAYS_CONFIG.firebase); const db=firebase.firestore();
+ firebase.auth().onAuthStateChanged(u=>{
+  if(!u||u.isAnonymous){$('app').innerHTML='<div class="g gate">Sign in on the <a style="color:#C6E39A" href="./">Marketing board</a> first, then reopen this page.</div>';return;}
+  db.doc('stock/profile').onSnapshot(s=>{stock=s.data()||{};render();});
+  db.collection('profileRequests').orderBy('at','desc').onSnapshot(s=>{rows=s.docs.map(d=>{const x=d.data();return {id:d.id,name:x.name,dept:x.dept,qty:x.qty,at:x.at&&x.at.toDate?x.at.toDate():null}});render();},e=>{$('rows').innerHTML='<tr><td colspan="4" class="empty">You don’t have access to this log.</td></tr>';});
+ });
+ $('cp').onclick=()=>{navigator.clipboard.writeText(FORM).then(()=>{$('cp').textContent='Link copied ✓';setTimeout(()=>$('cp').textContent='Copy form link',1800)})};
+ $('add').onclick=async()=>{const n=parseInt(prompt('How many new printed copies to add?'),10);if(!(n>0))return;await db.doc('stock/profile').update({total:firebase.firestore.FieldValue.increment(n),remaining:firebase.firestore.FieldValue.increment(n)});};
+ $('csv').onclick=()=>{const lines=[['Date','Name','Department','Copies']].concat(rows.map(x=>[fmt(x.at),x.name,x.dept||'',x.qty]));const csv='﻿'+lines.map(l=>l.map(v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"').join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='profile-inventory.csv';a.click();};
+})();
+</script></body></html>
