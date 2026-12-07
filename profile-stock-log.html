@@ -32,12 +32,18 @@ tr.new td{animation:hl 2.5s ease}@keyframes hl{from{background:rgba(169,196,127,
 .sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;padding:0 14px 14px}
 .sum div{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);font-size:13px}.sum b{display:block;font-size:18px}
 .gate{padding:40px;text-align:center}
+.rec{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;padding:16px 20px;margin-top:16px}
+.rec h3{margin:0 12px 0 0;font-size:16px;align-self:center}
+.rec label{display:flex;flex-direction:column;gap:5px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.rec input{font:inherit;font-size:14px;color:var(--ink);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:9px 12px;width:200px}
+.rec input[type=number]{width:90px}.rec .msg{font-size:13px;align-self:center;color:#C6E39A}.rec .msg.err{color:#F3B4A6}
 @media(max-width:800px){.kp{grid-template-columns:1fr 1fr}}
 </style></head><body><div class="wrap">
 <div class="g hd"><div><div class="eb">Marketing · Inventory</div><h1>Printed company profile</h1></div>
- <div class="btns"><button class="b" id="cp">Copy form link</button><button class="b" id="add">+ Add stock</button><button class="b p" id="csv">Export CSV</button></div></div>
+ <div class="btns"><a class="b" href="./">← Board</a><button class="b" id="add">+ Add stock</button><button class="b p" id="csv">Export CSV</button></div></div>
 <div id="app">
 <div class="kp"><div class="g k"><small>Printed</small><b id="tot">—</b></div><div class="g k"><small>Given out</small><b id="out">—</b></div><div class="g k av"><small>Available</small><b id="rem">—</b><div class="bar"><i id="bar" style="width:0"></i></div></div><div class="g k"><small>Entries</small><b id="cnt">—</b></div></div>
+<form class="g rec" id="rec"><h3>Record copies</h3><label>Name<input id="fn" required maxlength="80"></label><label>Department<input id="fd" required maxlength="60"></label><label>Copies<input id="fq" type="number" min="1" max="50" value="1" required></label><button class="b p" type="submit">Record</button><span class="msg" id="fm"></span></form>
 <div class="g tb" style="margin-top:16px"><div class="tbh"><h3>By department</h3></div><div class="sum" id="sum"></div>
  <div class="tbh"><h3>Log</h3><select id="flt"><option value="">All departments</option></select></div>
  <table><thead><tr><th>Date</th><th>Name</th><th>Department</th><th class="q">Copies</th></tr></thead><tbody id="rows"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody></table></div>
@@ -70,7 +76,9 @@ tr.new td{animation:hl 2.5s ease}@keyframes hl{from{background:rgba(169,196,127,
   db.doc('stock/profile').onSnapshot(s=>{stock=s.data()||{};render();});
   db.collection('profileRequests').orderBy('at','desc').onSnapshot(s=>{rows=s.docs.map(d=>{const x=d.data();return {id:d.id,name:x.name,dept:x.dept,qty:x.qty,at:x.at&&x.at.toDate?x.at.toDate():null}});render();},e=>{$('rows').innerHTML='<tr><td colspan="4" class="empty">You don’t have access to this log.</td></tr>';});
  });
- $('cp').onclick=()=>{navigator.clipboard.writeText(FORM).then(()=>{$('cp').textContent='Link copied ✓';setTimeout(()=>$('cp').textContent='Copy form link',1800)})};
+ $('rec').onsubmit=async e=>{e.preventDefault();const m=$('fm');m.className='msg';const name=$('fn').value.trim(),dept=$('fd').value.trim(),qty=parseInt($('fq').value,10);if(!name||!dept||!(qty>=1&&qty<=50))return;m.textContent='Saving…';
+  try{await db.runTransaction(async tx=>{const ref=db.doc('stock/profile'),sn=await tx.get(ref),rem=(sn.data()||{}).remaining|0;if(qty>rem)throw new Error('Only '+rem+' copies available.');tx.update(ref,{remaining:rem-qty,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});tx.set(db.collection('profileRequests').doc(),{name,dept,qty,before:rem,after:rem-qty,at:firebase.firestore.FieldValue.serverTimestamp()});});
+  m.textContent='Recorded — '+qty+' for '+name+'.';$('fn').value='';$('fq').value=1;$('fn').focus();}catch(err){m.className='msg err';m.textContent=err.message||'Could not save.';}};
  $('add').onclick=async()=>{const n=parseInt(prompt('How many new printed copies to add?'),10);if(!(n>0))return;await db.doc('stock/profile').update({total:firebase.firestore.FieldValue.increment(n),remaining:firebase.firestore.FieldValue.increment(n)});};
  $('csv').onclick=()=>{const lines=[['Date','Name','Department','Copies']].concat(rows.map(x=>[fmt(x.at),x.name,x.dept||'',x.qty]));const csv='﻿'+lines.map(l=>l.map(v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"').join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='profile-inventory.csv';a.click();};
 })();
