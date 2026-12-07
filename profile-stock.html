@@ -49,7 +49,7 @@ button[disabled]{opacity:.5;cursor:default}
  let db,ref;
  try{ firebase.initializeApp(window.ALMAYS_CONFIG.firebase); db=firebase.firestore(); ref=db.doc('stock/profile'); }catch(e){ msg('Could not connect. Please try again later.','err'); return; }
  const show=d=>{ if(!d) return; const r=d.remaining|0,t=d.total|0; $('rem').textContent=r; $('tot').textContent='of '+t+' printed copies'; $('bar').style.width=(t?Math.max(0,r/t*100):0)+'%'; $('q').max=Math.min(50,r); $('go').disabled=r<=0; if(r<=0) msg('All printed copies have been handed out. Please contact the Marketing team.','err'); };
- firebase.auth().signInAnonymously().catch(()=>{}).finally(()=>{ ref.onSnapshot(s=>show(s.data()),()=>{$('tot').textContent='Stock unavailable right now';}); });
+ const au=firebase.auth(); const start=()=>ref.onSnapshot(s=>show(s.data()),()=>{$('tot').textContent='Stock unavailable right now';}); const un=au.onAuthStateChanged(u=>{ un(); if(u) start(); else au.signInAnonymously().catch(()=>{}).finally(start); });
  $('f').addEventListener('submit',async e=>{ e.preventDefault();
   const name=$('nm').value.trim(), dept=$('dp').value.trim(), note=$('nt').value.trim(), qty=parseInt($('q').value,10);
   if(!name||!(qty>=1&&qty<=50)){ msg('Please enter your name and a quantity between 1 and 50.','err'); return; }
