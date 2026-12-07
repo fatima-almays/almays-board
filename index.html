@@ -1045,6 +1045,9 @@ article.task[data-id]:hover{border-color:#AEC486;box-shadow:0 6px 18px rgba(58,8
 .rp-card:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(30,60,45,.12)}.rp-card .rp-m{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7d9a55}
 .rp-card>b{font-size:18px;color:#1F3A30}.rp-card>small{color:#6b756f}.rp-k{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 4px}.rp-k i{font-style:normal;font-size:11px;color:#6b756f;background:#F3F5F1;border-radius:10px;padding:8px}.rp-k i b{display:block;font-size:15px;color:#43695B}
 .rp-card em{font-style:normal;font-weight:700;color:#43695B;font-size:13px;margin-top:2px}.rp-card.ld{cursor:default;opacity:.6}
+.sb-car{margin-left:auto;font-size:11px;opacity:0;transition:opacity .12s}.sb:hover .sb-car,.sb:focus-within .sb-car,body.sb-open .sb-car{opacity:.8}
+.sb-subs{display:none;margin:0 6px 6px 36px;padding-left:8px;border-left:1px solid rgba(255,255,255,.15)}.sb:hover .sb-subs,.sb:focus-within .sb-subs,body.sb-open .sb-subs{display:block}
+.sb-sub{display:block;padding:7px 10px;color:#cfe0c4;font-size:13px;text-decoration:none;border-radius:8px;white-space:nowrap}.sb-sub:hover{background:rgba(255,255,255,.06);color:#fff}.sb-sub.on{color:#A9C47F;font-weight:700}
 .rp-back{all:unset;cursor:pointer;display:inline-block;margin:0 0 12px;font-weight:700;font-size:13px;color:#43695B;background:#EEF3E5;padding:8px 14px;border-radius:99px}
 .mp-ph3{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px}.mp-ph3 div{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:6px 11px;background:rgba(255,255,255,.06)}.mp-ph3 div.now{background:var(--lime);color:var(--deep);border-color:var(--lime)}.mp-ph3 small{display:block;font-size:10.5px;opacity:.8;font-weight:700}.mp-ph3 b{font-size:13px}.mp-ph3>span{opacity:.6}.mp-ph3 .tbc{border-style:dashed;font-size:12.5px;font-weight:800}
 .mp-main{margin-top:12px!important;font-weight:700;opacity:1!important}.mp-main small{font-weight:500;opacity:.8}
@@ -3485,6 +3488,8 @@ async function secWrite(id,patch,msg){
 document.addEventListener("click",e=>{
   const q=s=>e.target.closest&&e.target.closest(s);
   let b;
+  if(b=q("[data-sxrpt]")){ e.preventDefault(); X.rptOpen=true; goSec("reports"); MON.rpick=b.dataset.sxrpt; renderMonth(); renderSidebar(); window.scrollTo(0,0); document.body.classList.remove("sb-open"); return; }
+  if((b=q("[data-sxnav]"))&&b.dataset.sxnav==="reports"){ e.preventDefault(); X.rptOpen=!X.rptOpen; renderSidebar(); return; }
   if(b=q("[data-sxnav]")){ e.preventDefault(); goSec(b.dataset.sxnav); document.body.classList.remove("sb-open"); return; }
   if(b=q("[data-sxgo]")){ goSec(b.dataset.sxgo); return; }
   if(b=q("[data-wtask]")){ goSec(b.dataset.wsec); X.sel=b.dataset.wtask; renderSec(); return; }
@@ -3530,7 +3535,8 @@ function renderSidebar(){
   const over=id=>{const n=secGroups(secTasks(id)).over.length; return n?`<span class="sb-bd">${n}</span>`:"";};
   let html="", last=null;
   SECS.forEach(s=>{ if(s.owner&&!canLog()) return; if(s.g!==last){ if(s.g) html+=`<div class="sb-g">${esc(s.g)}</div>`; last=s.g; }
-    html+=`<a href="#" class="sb-i${cur===s.id?" on":""}" data-sxnav="${s.id}" title="${esc(s.l)}"><span class="sb-ic">${s.ic}</span><span>${esc(s.l)}</span>${!s.page&&s.id!=="home"?over(s.id):s.id==="home"?over("home"):""}</a>`; });
+    html+=`<a href="#" class="sb-i${cur===s.id?" on":""}" data-sxnav="${s.id}" title="${esc(s.l)}"><span class="sb-ic">${s.ic}</span><span>${esc(s.l)}</span>${!s.page&&s.id!=="home"?over(s.id):s.id==="home"?over("home"):""}${s.id==="reports"?`<span class="sb-car">${X.rptOpen?"▾":"▸"}</span>`:""}</a>`;
+    if(s.id==="reports"&&X.rptOpen) html+=`<div class="sb-subs">${rptMonths().map(mo=>`<a href="#" class="sb-sub${W.page==="month"&&MON.rpick===mo?" on":""}" data-sxrpt="${mo}">${esc(monthName(mo))}</a>`).join("")}</div>`; });
   sb.querySelector(".sb-nav").innerHTML=html;
 }
 function curMonth(){ return todayISO().slice(0,7); }
