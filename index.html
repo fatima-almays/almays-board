@@ -3705,6 +3705,7 @@ const SECS=[
   {g:"Marketing",id:"brand",l:"Brand & Creative",ic:"🎨",col:"#C9A227"},
   {g:"Marketing",id:"plans",l:"Plans",ic:"🗺️",page:"month",tab:"plan"},
   {g:"Marketing",id:"reports",l:"Reports",ic:"📊",page:"month",tab:"report"},
+  {g:"Marketing",id:"inventory",l:"Profile inventory",ic:"📦",url:"profile-stock-log.html",owner:true},
   {g:"Contracts",id:"contracts",l:"Contracts",ic:"📄",col:"#7A5AF8"},
   {g:"Odoo",id:"odoo",l:"Odoo project",ic:"⚙️",col:"#2E8B6F"},
   {g:"More",id:"log",l:"Daily log",ic:"📝",page:"log",owner:true},
@@ -3850,6 +3851,7 @@ document.addEventListener("submit",e=>{
 });
 function goSec(id){
   const s=SECS.find(x=>x.id===id); if(!s) return;
+  if(s.url){ location.href=s.url; return; }
   if(s.page){ if(s.tab){ MON.tab=s.tab; store.set("almays-mtab",s.tab); MON.month=curMonth(); MON.rpick=null; MON.cmp=false; } X.navId=id; setPage(s.page); }
   else { X.sec=id; X.navId=id; X.sel=null; store.set("almays-sec",id); setPage("sec"); }
   renderSidebar();
@@ -3860,7 +3862,7 @@ function renderSidebar(){
   const over=id=>{const n=secGroups(secTasks(id)).over.length; return n?`<span class="sb-bd">${n}</span>`:"";};
   let html="", last=null;
   SECS.forEach(s=>{ if(s.owner&&!canLog()) return; if(s.g!==last){ if(s.g) html+=`<div class="sb-g">${esc(s.g)}</div>`; last=s.g; }
-    html+=`<a href="#" class="sb-i${cur===s.id?" on":""}" data-sxnav="${s.id}" title="${esc(s.l)}"><span class="sb-ic">${s.ic}</span><span>${esc(s.l)}</span>${!s.page&&s.id!=="home"?over(s.id):s.id==="home"?over("home"):""}${s.id==="reports"?`<span class="sb-car">${X.rptOpen?"▾":"▸"}</span>`:""}</a>`;
+    html+=`<a href="#" class="sb-i${cur===s.id?" on":""}" data-sxnav="${s.id}" title="${esc(s.l)}"><span class="sb-ic">${s.ic}</span><span>${esc(s.l)}</span>${!s.page&&!s.url&&s.id!=="home"?over(s.id):s.id==="home"?over("home"):""}${s.id==="reports"?`<span class="sb-car">${X.rptOpen?"▾":"▸"}</span>`:""}</a>`;
     if(s.id==="reports"&&X.rptOpen) html+=`<div class="sb-subs">${rptMonths().map(mo=>`<a href="#" class="sb-sub${W.page==="month"&&!MON.cmp&&MON.rpick===mo?" on":""}" data-sxrpt="${mo}">${esc(monthName(mo))}</a>`).join("")}<a href="#" class="sb-sub sb-cmp${W.page==="month"&&MON.cmp?" on":""}" data-sxcmp="1">⇄ Compare months</a></div>`; });
   sb.querySelector(".sb-nav").innerHTML=html;
 }
