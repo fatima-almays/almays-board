@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al Mays · ChatGPT Ads</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+:root{--lime:#A9C47F;--beige:#D7D2CB;--ink:#F2F5EF;--mut:rgba(242,245,239,.62);--warn:#F2C98A}
+*{box-sizing:border-box}html,body{margin:0}
+html{min-height:100%;background-color:#152821;background:radial-gradient(40% 45% at 85% 5%,rgba(198,230,140,.55),transparent 70%),radial-gradient(40% 50% at 5% 15%,rgba(84,150,122,.85),transparent 72%),radial-gradient(40% 46% at 70% 100%,rgba(232,224,210,.3),transparent 70%),linear-gradient(160deg,#1E3A31,#152821 50%,#1A2E26)}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);min-height:100vh;padding:28px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.g{border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.04));backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 18px 44px rgba(0,0,0,.28)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;flex-wrap:wrap}
+.eb{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--beige)}
+h1{margin:4px 0 0;font-size:26px}.sub{font-size:13px;color:var(--mut);margin-top:4px}
+.b{all:unset;cursor:pointer;font-size:13px;font-weight:700;padding:9px 14px;border-radius:99px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2)}
+.kp{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.k{padding:16px 18px}.k small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.k b{display:block;font-size:28px;font-weight:800;margin-top:6px;white-space:nowrap}.k i{display:block;font-style:normal;font-size:11.5px;color:var(--mut);margin-top:4px}
+.k.hl b{background:linear-gradient(90deg,#fff,var(--beige),var(--lime));-webkit-background-clip:text;color:transparent}
+.row{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.pn{padding:18px 20px}.pn h3{margin:0 0 12px;font-size:16px}
+.bar{height:10px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin:8px 0 6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--beige))}
+.pc{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:right;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.12)}
+th:first-child,td:first-child{text-align:left}
+td{padding:11px 10px;border-bottom:1px solid rgba(255,255,255,.07);text-align:right;font-variant-numeric:tabular-nums}
+td:first-child b{display:block}td:first-child span{font-size:11.5px;color:var(--mut)}
+.ins{display:flex;flex-direction:column;gap:10px}
+.in{display:flex;gap:10px;padding:11px 13px;border-radius:14px;background:rgba(255,255,255,.06);font-size:13.5px;line-height:1.5}
+.in .d{flex:none;width:9px;height:9px;border-radius:50%;margin-top:6px;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+.in.w .d{background:var(--warn);box-shadow:0 0 10px var(--warn)}
+svg text{fill:var(--mut);font:600 11px Montserrat,sans-serif}
+.lg{display:flex;gap:16px;font-size:12px;color:var(--mut);margin-top:6px}.lg span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.ft{font-size:11.5px;color:var(--mut);text-align:center;padding:4px}
+@media(max-width:980px){.kp{grid-template-columns:repeat(3,1fr)}.row{grid-template-columns:1fr}}
+@media(max-width:560px){.kp{grid-template-columns:1fr 1fr}body{padding:14px}}
+</style></head><body><div class="wrap">
+<div class="g hd"><div><div class="eb">Marketing · Paid media</div><h1>ChatGPT Ads performance</h1><div class="sub" id="sub"></div></div><a class="b" href="./">← Board</a></div>
+<div class="kp" id="kp"></div>
+<div class="row">
+ <div class="g pn"><h3>Daily trend</h3><svg id="ch" viewBox="0 0 640 230" width="100%"></svg><div class="lg"><span style="--c:#A9C47F">Spend (SAR)</span><span style="--c:#D7D2CB">Clicks</span></div></div>
+ <div class="g pn"><h3>Budget pacing</h3><div id="pace"></div></div>
+</div>
+<div class="row">
+ <div class="g pn"><h3>By campaign</h3><table><thead><tr><th>Campaign</th><th>Spend</th><th>Impr.</th><th>Reach</th><th>Clicks</th><th>CTR</th><th>CPC</th><th>CPM</th></tr></thead><tbody id="cmp"></tbody></table></div>
+ <div class="g pn"><h3>Key insights</h3><div class="ins" id="ins"></div></div>
+</div>
+<div class="ft" id="ft"></div>
+</div>
+<script>
+const DATA={
+ updated:"2026-12-10 12:10 (Riyadh)", period:"Launched 8 Dec 2026 · campaigns run to 29 Dec 2026",
+ campaigns:[
+  {name:"Traffic",goal:"Clicks · target CPC SAR 3",spend:447.72,impr:7838,reach:6405,freq:1.22,clicks:162,budget:1050},
+  {name:"Reach",goal:"Impressions",spend:118.74,impr:6608,reach:5614,freq:1.18,clicks:58,budget:450}],
+ daily:[{d:"8 Dec",spend:183.47,impr:4733,clicks:69},{d:"9 Dec",spend:300.40,impr:7129,clicks:109},{d:"10 Dec*",spend:43.04,impr:2585,clicks:42}],
+ promo:{toSpend:901.29,by:"13 Dec",credit:1500}, conversions:false, end:"2026-12-29"
+};
+const $=id=>document.getElementById(id),f0=n=>Math.round(n).toLocaleString('en-US'),f2=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),pct=n=>(n*100).toFixed(2)+'%';
+const C=DATA.campaigns,S=k=>C.reduce((a,c)=>a+c[k],0);
+const spend=S('spend'),impr=S('impr'),clicks=S('clicks'),reach=S('reach'),budget=S('budget');
+$('sub').textContent=DATA.period;
+$('ft').textContent='Source: OpenAI Ads Manager · last updated '+DATA.updated+' · * today is preliminary';
+const kp=[['Spend','SAR '+f2(spend),'of SAR '+f0(budget)+' budget',1],['Impressions',f0(impr),'times our ads were shown'],['Reach',f0(reach),'unique people (sum of campaigns)'],['Clicks',f0(clicks),'visits to the website',1],['CTR',pct(clicks/impr),'clicks per 100 impressions'],['Avg CPC','SAR '+f2(spend/clicks),'cost per website visit']];
+$('kp').innerHTML=kp.map(([l,v,s,h])=>`<div class="g k${h?' hl':''}"><small>${l}</small><b>${v}</b><i>${s}</i></div>`).join('');
+$('cmp').innerHTML=C.map(c=>`<tr><td><b>${c.name}</b><span>${c.goal}</span></td><td>${f2(c.spend)}</td><td>${f0(c.impr)}</td><td>${f0(c.reach)}</td><td>${c.clicks}</td><td>${pct(c.clicks/c.impr)}</td><td>${f2(c.spend/c.clicks)}</td><td>${f2(c.spend/c.impr*1000)}</td></tr>`).join('')+`<tr><td><b>Total</b></td><td><b>${f2(spend)}</b></td><td><b>${f0(impr)}</b></td><td>—</td><td><b>${clicks}</b></td><td><b>${pct(clicks/impr)}</b></td><td><b>${f2(spend/clicks)}</b></td><td><b>${f2(spend/impr*1000)}</b></td></tr>`;
+// pacing
+const full=DATA.daily.filter(x=>!/\*/.test(x.d)),avg=full.reduce((a,x)=>a+x.spend,0)/full.length,left=budget-spend,days=left/avg;
+const daysToEnd=Math.round((new Date(DATA.end)-new Date('2026-12-10'))/864e5);
+$('pace').innerHTML=`<div class="pc"><span>Spent SAR ${f2(spend)}</span><span>${Math.round(spend/budget*100)}% of SAR ${f0(budget)}</span></div><div class="bar"><i style="width:${spend/budget*100}%"></i></div>
+<div class="pc"><span>Remaining SAR ${f2(left)}</span><span>${daysToEnd} days to 29 Dec</span></div>
+<div style="margin-top:14px;font-size:13.5px;line-height:1.6">Average daily spend: <b>SAR ${f2(avg)}</b><br>At this pace the budget lasts about <b>${days.toFixed(1)} more days</b>.</div>`+
+C.map(c=>`<div style="margin-top:12px"><div class="pc"><span>${c.name}</span><span>SAR ${f2(c.spend)} / ${f0(c.budget)}</span></div><div class="bar" style="height:6px"><i style="width:${c.spend/c.budget*100}%"></i></div></div>`).join('');
+// insights
+const tr=C[0],re=C[1],ins=[
+ [0,`Traffic campaign: CTR ${pct(tr.clicks/tr.impr)} and CPC SAR ${f2(tr.spend/tr.clicks)}, within the SAR 3 target.`],
+ [0,`Reach campaign: ${f0(re.impr)} impressions at a low CPM of SAR ${f2(re.spend/re.impr*1000)}, good for awareness.`],
+ [0,`Frequency ${tr.freq}–${re.freq}: each person saw the ads about once, so no ad fatigue yet.`],
+ [days<daysToEnd?1:0,`At the current pace the budget runs out in ~${Math.round(days)} days, well before the 29 Dec end date.`],
+ [1,`Promotion: spend SAR ${f2(DATA.promo.toSpend)} more by ${DATA.promo.by} to receive SAR ${f0(DATA.promo.credit)} in ad credit.`],
+ [1,'Conversion tracking is not set up yet, so leads/form submissions from these ads are not measured.']];
+$('ins').innerHTML=ins.map(([w,t])=>`<div class="in${w?' w':''}"><span class="d"></span><span>${t}</span></div>`).join('');
+// chart
+(function(){const D=DATA.daily,W=640,H=230,L=44,R=40,T=14,B=30,n=D.length,ms=Math.max(...D.map(x=>x.spend))*1.15,mc=Math.max(...D.map(x=>x.clicks))*1.15;
+ const P=60,x=i=>L+P+(W-L-R-2*P)*(n===1?.5:i/(n-1)),ys=v=>T+(H-T-B)*(1-v/ms),yc=v=>T+(H-T-B)*(1-v/mc);
+ let s='';for(let k=0;k<=4;k++){const y=T+(H-T-B)*k/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="rgba(255,255,255,.08)"/><text x="${L-8}" y="${y+4}" text-anchor="end">${Math.round(ms*(1-k/4))}</text><text x="${W-R+8}" y="${y+4}">${Math.round(mc*(1-k/4))}</text>`;}
+ const bw=36;D.forEach((d,i)=>{s+=`<rect x="${x(i)-bw/2}" y="${ys(d.spend)}" width="${bw}" height="${H-B-ys(d.spend)}" rx="8" fill="url(#gs)" opacity="${/\*/.test(d.d)?.45:1}"><title>${d.d}: SAR ${f2(d.spend)}</title></rect><text x="${x(i)}" y="${H-10}" text-anchor="middle">${d.d}</text><text x="${x(i)}" y="${ys(d.spend)+(H-B-ys(d.spend)>26?17:-6)}" text-anchor="middle" style="fill:${H-B-ys(d.spend)>26?'#13221D':'#F2F5EF'}">${Math.round(d.spend)}</text>`;});
+ s+=`<polyline fill="none" stroke="#D7D2CB" stroke-width="2.5" points="${D.map((d,i)=>x(i)+','+yc(d.clicks)).join(' ')}"/>`+D.map((d,i)=>`<circle cx="${x(i)}" cy="${yc(d.clicks)}" r="4.5" fill="#152821" stroke="#D7D2CB" stroke-width="2.5"><title>${d.d}: ${d.clicks} clicks</title></circle>`).join('');
+ $('ch').innerHTML=`<defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C6E39A"/><stop offset="1" stop-color="#A9C47F" stop-opacity=".55"/></linearGradient></defs>`+s;})();
+</script></body></html>
