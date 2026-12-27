@@ -1,0 +1,419 @@
+{
+ "month": "2027-01",
+ "title": "January 2027",
+ "sub": "January posting plan: daily stories, one post a week (every Sunday) on Instagram and LinkedIn, the motion of the month on 13 January, and a bulk email on Tuesdays. Each post shows its type: image, motion or carousel.",
+ "posts": [
+  {
+   "id": "j1",
+   "day": 3,
+   "img": "p03.svg",
+   "type": "Carousel post (كاروسيل) · Instagram & LinkedIn · New Year & our team",
+   "title": "Happy New Year: a surprise for our team",
+   "ar": "عامٌ جديد سعيد! نستقبل 2027 بكل تفاؤل وطموح، ونتمنى أن يكون عام خير ونجاح للجميع. وبدأنا عامنا بمفاجأة صغيرة لفريقنا: علب حلويات خُبزت طازجة في مطبخ الميس المركزي، مع بطاقة تهنئة على كل مكتب، وجدار أمنيات شارك فيه الجميع أمنياتهم للعام الجديد. لأن نجاحنا يبدأ من فريقنا.",
+   "en": "Happy New Year! We welcome 2027 with optimism and ambition, wishing everyone a year of success. We started our year with a small surprise for our team: treats freshly baked at Al Mays Central Kitchen, a card on every desk, and a wishes board where everyone shared their hopes for the new year. Because our success starts with our team.",
+   "tags": "#الميس_للتموين #AlMaysCatering #نغذي_طموحكم #فريق_الميس #عام_جديد #NewYear2027 #OurTeam",
+   "platforms": [
+    "LinkedIn",
+    "Instagram",
+    "X"
+   ],
+   "note": "Post type: Carousel post (كاروسيل). Idea: The New Year post opens with a warm New Year message, then covers the staff surprise on Sunday 3 January: treat jars freshly baked at Al Mays Central Kitchen, a card on every desk and the wishes board. Content: Photo carousel (4–6 photos) + 15s Reel. LinkedIn is the main channel for this one. Photograph the surprise that morning; show people only with their consent."
+  },
+  {
+   "id": "j2",
+   "day": 10,
+   "img": "p10.svg",
+   "type": "Image post (صورة) · Weekly post · Menus",
+   "title": "Menus from different cultures",
+   "ar": "فرق العمل في مواقعكم من ثقافات مختلفة، وقوائمنا كذلك. نقدّم قوائم عربية وآسيوية وغربية متنوعة، تُحضَّر في مطابخنا المركزية بالجودة نفسها، ليجد كل موظف وجبته المفضّلة. اطلبوا قائمة تناسب فريقكم.",
+   "en": "Your teams come from different cultures, and so do our menus. We offer varied Arab, Asian and Western menus, prepared in our central kitchens to the same standard, so every employee finds a meal they enjoy. Ask for a menu that suits your team.",
+   "tags": "#الميس_للتموين #AlMaysCatering #نغذي_طموحكم #قوائم_متنوعة #مطابخ_مركزية #Menus #WorkforceCatering",
+   "platforms": [
+    "Instagram",
+    "LinkedIn",
+    "X",
+    "Google Business Profile"
+   ],
+   "note": "Post type: Image post (صورة). Idea: Show the variety of Arab, Asian and Western menus for multicultural teams. Content: Weekly post · Static design + Reel (7s motion version). Same day on all platforms. Instagram: post as a Reel with the motion version and write «الرابط في البايو». LinkedIn: static image, 3–5 hashtags."
+  },
+  {
+   "id": "m1",
+   "day": 13,
+   "img": "p13.svg",
+   "type": "Motion video (موشن) · all platforms · Motion of the month",
+   "title": "Motion of the month: A Day at Al Mays",
+   "ar": "قبل أن يبدأ يومكم، يبدأ يومنا. من التحضير في مطابخنا المركزية، إلى فحص الجودة والتغليف، ثم الطريق إلى مواقعكم، لتصل وجبة موظفيكم في موعدها. يومٌ يتكرر كل يوم.. بالالتزام والجودة نفسها.",
+   "en": "Before your day starts, ours has begun. From preparation in our central kitchens, to quality checks and packing, then the road to your sites, so your employees' meals arrive on time. A day that repeats every day, with the same commitment and quality.",
+   "tags": "#الميس_للتموين #AlMaysCatering #نغذي_طموحكم #يوم_في_الميس #ADayAtAlMays #Catering #SaudiArabia",
+   "platforms": [
+    "Instagram",
+    "LinkedIn",
+    "X",
+    "Google Business Profile"
+   ],
+   "note": "Post type: Motion video (موشن). Idea: A clock moves from dawn to lunch; each hour reveals a step and a counter: 5+ central kitchens, ISO 22000 and HACCP, 45,000+ meals, the van route on the map, 20,000+ employees served, then \"commitment to consistent quality, every day\" and the logo reveal. Same style as the December motion. Content: Motion video · about 40s · landscape 16:9 + full iPhone vertical. Fixed slot: one new motion every month, second week, all platforms. Match the clock times to the real kitchen schedule before production."
+  },
+  {
+   "id": "j4",
+   "day": 17,
+   "img": "p17.svg",
+   "type": "Image post (صورة) · Weekly post · Services",
+   "title": "Catering & support services",
+   "ar": "شريك واحد لاحتياجات مواقعكم اليومية. نجمع في الميس بين الإعاشة والخدمات التشغيلية المساندة، لتتفرغوا لأعمالكم ونتولى نحن التفاصيل. تواصلوا معنا لمعرفة الحل الأنسب لموقعكم.",
+   "en": "One partner for your sites' daily needs. Al Mays combines catering with operational support services, so you can focus on your business while we handle the details. Contact us to find the right solution for your site.",
+   "tags": "#الميس_للتموين #AlMaysCatering #نغذي_طموحكم #خدمات_مساندة #SupportServices #CateringSolutions",
+   "platforms": [
+    "Instagram",
+    "LinkedIn",
+    "X",
+    "Google Business Profile"
+   ],
+   "note": "Post type: Image post (صورة). Idea: One partner for a site's daily needs: catering together with operational support services. Content: Weekly post · Static design + Reel (7s motion version). Same day on all platforms. Instagram: post as a Reel with the motion version and write «الرابط في البايو». LinkedIn: static image, 3–5 hashtags. Add the list of support services before posting."
+  },
+  {
+   "id": "j5",
+   "day": 24,
+   "img": "p24.svg",
+   "type": "Image post (صورة) · Weekly post · Ramadan",
+   "title": "Ready for Ramadan: Iftar meals",
+   "ar": "رمضان على الأبواب، ونحن جاهزون. نجهّز وجبات إفطار صائم مغلّفة فردياً، تصل إلى مواقعكم في موعدها، وبمعايير سلامة الغذاء نفسها. احجزوا إعاشة رمضان لموظفيكم مبكراً.",
+   "en": "Ramadan is near, and we are ready. We prepare individually packed Iftar meals, delivered to your sites on time and to the same food-safety standards. Book Ramadan catering for your employees early.",
+   "tags": "#الميس_للتموين #AlMaysCatering #نغذي_طموحكم #رمضان #إفطار_صائم #Ramadan #IftarMeals",
+   "platforms": [
+    "Instagram",
+    "LinkedIn",
+    "X",
+    "Google Business Profile"
+   ],
+   "note": "Post type: Image post (صورة). Idea: Ramadan is expected on 8 February, so invite companies to book Ramadan catering early, with individually packed Iftar meals. Content: Weekly post · Static design + Reel (7s motion version). Same day on all platforms. Instagram: post as a Reel with the motion version and write «الرابط في البايو». LinkedIn: static image, 3–5 hashtags. Confirm Iftar capacity and the last booking date with Operations."
+  },
+  {
+   "id": "j6",
+   "day": 31,
+   "img": "p31.svg",
+   "type": "Image post (صورة) · Weekly post · Why Al Mays",
+   "title": "Why Al Mays: 200+ partners since 2012",
+   "ar": "ثقة تُبنى منذ 2012. أكثر من 200 شريك نجاح يعتمدون على الميس للتموين والإعاشة، بتصنيف الدرجة الأولى والتزام مستمر بالجودة في كل موقع نخدمه. انضموا إلى شركائنا، وتواصلوا معنا لعرض يناسبكم.",
+   "en": "Trust built since 2012. More than 200 success partners rely on Al Mays Catering Solutions, with a first-class classification and a lasting commitment to quality at every site we serve. Join our partners and contact us for an offer that fits your needs.",
+   "tags": "#الميس_للتموين #AlMaysCatering #نغذي_طموحكم #ليش_الميس #شركاء_النجاح #TrustedPartner",
+   "platforms": [
+    "Instagram",
+    "LinkedIn",
+    "X",
+    "Google Business Profile"
+   ],
+   "note": "Post type: Image post (صورة). Idea: Trust built since 2012: 200+ success partners, first-class classification and a lasting commitment to quality. Content: Weekly post · Static design + Reel (7s motion version). Same day on all platforms. Instagram: post as a Reel with the motion version and write «الرابط في البايو». LinkedIn: static image, 3–5 hashtags."
+  }
+ ],
+ "emails": [
+  {
+   "id": "e1",
+   "day": 5,
+   "img": "p03.svg",
+   "sector": "All sectors",
+   "sectorAr": "الجميع",
+   "title": "A new year, the same quality every day",
+   "ar": "عامٌ جديد.. والجودة نفسها كل يوم\nنبدأ 2027 بالتزامنا المعتاد: أكثر من 45,000 وجبة يومياً من أكثر من 5 مطابخ مركزية، بمعايير ISO 22000 وHACCP. يسعدنا أن نكون شريككم في الإعاشة هذا العام. تواصلوا معنا عبر almays.com.sa لعرض يناسب منشأتكم.",
+   "en": "We start 2027 with our usual commitment: more than 45,000 meals a day from 5+ central kitchens, under ISO 22000 and HACCP standards. We would be glad to be your catering partner this year. Visit almays.com.sa to request an offer for your facility."
+  },
+  {
+   "id": "e2",
+   "day": 19,
+   "img": "p24.svg",
+   "sector": "Companies & institutions",
+   "sectorAr": "الشركات والمؤسسات",
+   "title": "Plan Ramadan catering early",
+   "ar": "جهّزوا إعاشة رمضان لموظفيكم مبكراً\nرمضان على الأبواب. نجهّز وجبات إفطار صائم مغلّفة فردياً وقوائم رمضانية متنوعة، تصل إلى مواقعكم في موعدها. احجزوا مبكراً لضمان جاهزية الخدمة من أول يوم في رمضان. تواصلوا معنا عبر almays.com.sa.",
+   "en": "Ramadan is near. We prepare individually packed Iftar meals and varied Ramadan menus, delivered to your sites on time. Book early so the service is ready from the first day of Ramadan. Visit almays.com.sa."
+  },
+  {
+   "id": "e3",
+   "day": 26,
+   "img": "p24.svg",
+   "sector": "Factories & construction",
+   "sectorAr": "المصانع والمقاولات",
+   "title": "Iftar meals on site",
+   "ar": "وجبات إفطار تصل إلى مواقعكم في موعدها\nمواقع العمل لا تتوقف في رمضان، ووجباتكم كذلك. أسطولنا اليومي يوصل وجبات الإفطار المغلّفة فردياً إلى مواقعكم في الوقت المحدد وبمعايير سلامة الغذاء. احجزوا إعاشة رمضان لفرقكم عبر almays.com.sa.",
+   "en": "Work sites don't stop in Ramadan, and neither do your meals. Our daily fleet delivers individually packed Iftar meals to your sites on time and to food-safety standards. Book Ramadan catering for your teams at almays.com.sa."
+  }
+ ],
+ "goals": [
+  [
+   "📈",
+   "Reach",
+   "+15%",
+   "vs December, all platforms"
+  ],
+  [
+   "💬",
+   "Engagement",
+   "≥ 3.5%",
+   "Instagram & LinkedIn"
+  ],
+  [
+   "🎬",
+   "Reel views",
+   "+25%",
+   "Instagram Reels & motion video"
+  ],
+  [
+   "👥",
+   "New followers",
+   "+300",
+   "LinkedIn & Instagram"
+  ],
+  [
+   "✉️",
+   "Email opens",
+   "≥ 25%",
+   "Click rate ≥ 3%"
+  ],
+  [
+   "📩",
+   "Quote requests",
+   "10+",
+   "Social, website & ChatGPT"
+  ]
+ ],
+ "flow": [
+  [
+   "✍️",
+   "Draft",
+   "Fatima"
+  ],
+  [
+   "👀",
+   "Review",
+   "Fatima"
+  ],
+  [
+   "🚀",
+   "Publish",
+   "Fatima"
+  ],
+  [
+   "📊",
+   "Report",
+   "Fatima · 5–6 Feb"
+  ]
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "day": 1,
+   "title": "New Year greeting",
+   "ar": "ستوري: بطاقة تهنئة بالعام الجديد بهوية الميس.",
+   "en": "Story: a simple greeting card in brand colours with the logo."
+  },
+  {
+   "id": "s2",
+   "day": 2,
+   "title": "Team spotlight",
+   "ar": "ستوري: أحد طهاة المطبخ المركزي ودوره.",
+   "en": "Story: a chef from the central kitchen and their role."
+  },
+  {
+   "id": "s3",
+   "day": 3,
+   "title": "New Year surprise, live",
+   "ar": "ستوري مباشر: علب الهدايا على المكاتب وجدار الأمنيات مع وصول الفريق.",
+   "en": "Story: the gift jars on the desks and the wishes board as the team arrives."
+  },
+  {
+   "id": "s4",
+   "day": 4,
+   "title": "Dish of the day",
+   "ar": "ستوري: إعادة نشر بوست مفاجأة السنة الجديدة.",
+   "en": "Story: repost the New Year surprise post."
+  },
+  {
+   "id": "s5",
+   "day": 5,
+   "title": "Central kitchen: behind the scenes",
+   "ar": "ستوري: التحضير الصباحي في المطبخ المركزي.",
+   "en": "Story: morning preparation at the central kitchen."
+  },
+  {
+   "id": "s6",
+   "day": 6,
+   "title": "Food safety tip",
+   "ar": "ستوري: النظافة أولاً، القفازات وأغطية الشعر وغسل اليدين قبل كل وردية.",
+   "en": "Story: hygiene first: gloves, hair covers and hand washing before every shift."
+  },
+  {
+   "id": "s7",
+   "day": 7,
+   "title": "Poll / Q&A",
+   "ar": "ستوري استفتاء: «أي قائمة يفضّلها فريقكم؟ عربي / آسيوي / غربي».",
+   "en": "Story: poll: «أي قائمة يفضّلها فريقكم؟ عربي / آسيوي / غربي»."
+  },
+  {
+   "id": "s8",
+   "day": 8,
+   "title": "Fleet & client sites",
+   "ar": "ستوري: سيارات الأسطول تنطلق من المطبخ المركزي صباحاً.",
+   "en": "Story: vans leaving the central kitchen in the morning."
+  },
+  {
+   "id": "s9",
+   "day": 9,
+   "title": "Team spotlight",
+   "ar": "ستوري: التعريف بأحد أفراد الفريق.",
+   "en": "Story: team member spotlight."
+  },
+  {
+   "id": "s10",
+   "day": 10,
+   "title": "Repost: this week's post",
+   "ar": "ستوري: إعادة نشر بوست القوائم.",
+   "en": "Story: repost the menus post."
+  },
+  {
+   "id": "s11",
+   "day": 11,
+   "title": "Dish of the day",
+   "ar": "ستوري: طبق آسيوي اليوم.",
+   "en": "Story: asian dish of the day."
+  },
+  {
+   "id": "s12",
+   "day": 12,
+   "title": "Central kitchen: behind the scenes",
+   "ar": "ستوري: فحص الجودة على الخط قبل التغليف.",
+   "en": "Story: quality check on the line before packing."
+  },
+  {
+   "id": "s13",
+   "day": 13,
+   "title": "Motion reshare",
+   "ar": "ستوري: إعادة نشر موشن الشهر بالنسخة الطولية.",
+   "en": "Story: reshare the motion of the month on the day it goes live."
+  },
+  {
+   "id": "s14",
+   "day": 14,
+   "title": "Poll / Q&A",
+   "ar": "ستوري سؤال وجواب: «تقدرون تخدمون أكثر من موقع؟» والجواب في الشريحة التالية.",
+   "en": "Story: q&A: «تقدرون تخدمون أكثر من موقع؟» with the answer in the next slide."
+  },
+  {
+   "id": "s15",
+   "day": 15,
+   "title": "Fleet & client sites",
+   "ar": "ستوري: وصول التوصيل إلى موقع عميل (بدون شعارات العملاء).",
+   "en": "Story: delivery arriving at a client site (no client logos)."
+  },
+  {
+   "id": "s16",
+   "day": 16,
+   "title": "Team spotlight",
+   "ar": "ستوري: التعريف بأحد أفراد الفريق.",
+   "en": "Story: team member spotlight."
+  },
+  {
+   "id": "s17",
+   "day": 17,
+   "title": "Repost: this week's post",
+   "ar": "ستوري: إعادة نشر بوست الخدمات المساندة.",
+   "en": "Story: repost the support services post."
+  },
+  {
+   "id": "s18",
+   "day": 18,
+   "title": "Dish of the day",
+   "ar": "ستوري: طبق غربي اليوم.",
+   "en": "Story: western dish of the day."
+  },
+  {
+   "id": "s19",
+   "day": 19,
+   "title": "Central kitchen: behind the scenes",
+   "ar": "ستوري: قسم المخبوزات والحلويات أثناء العمل.",
+   "en": "Story: bakery and desserts section at work."
+  },
+  {
+   "id": "s20",
+   "day": 20,
+   "title": "Food safety tip",
+   "ar": "ستوري: التخزين، كل صنف عليه ملصق وتاريخ.",
+   "en": "Story: storage: every item labelled and dated."
+  },
+  {
+   "id": "s21",
+   "day": 21,
+   "title": "Poll / Q&A",
+   "ar": "ستوري استفتاء: «هل توفّرون وجبات إفطار لموظفيكم في رمضان؟ نعم / نخطط لذلك».",
+   "en": "Story: poll: «هل توفّرون وجبات إفطار لموظفيكم في رمضان؟ نعم / نخطط لذلك»."
+  },
+  {
+   "id": "s22",
+   "day": 22,
+   "title": "Fleet & client sites",
+   "ar": "ستوري: الأسطول في الطريق.",
+   "en": "Story: fleet on the road."
+  },
+  {
+   "id": "s23",
+   "day": 23,
+   "title": "Team spotlight",
+   "ar": "ستوري: التعريف بأحد أفراد الفريق.",
+   "en": "Story: team member spotlight."
+  },
+  {
+   "id": "s24",
+   "day": 24,
+   "title": "Repost: this week's post",
+   "ar": "ستوري: إعادة نشر بوست رمضان مع ملصق «احجزوا مبكراً».",
+   "en": "Story: repost the Ramadan post with a «احجزوا مبكراً» sticker."
+  },
+  {
+   "id": "s25",
+   "day": 25,
+   "title": "Ramadan countdown",
+   "ar": "ستوري العد التنازلي لرمضان: طبق من القائمة الرمضانية.",
+   "en": "Story: a dish from the Ramadan menu."
+  },
+  {
+   "id": "s26",
+   "day": 26,
+   "title": "Ramadan countdown",
+   "ar": "ستوري العد التنازلي لرمضان: تجربة تغليف وجبات الإفطار.",
+   "en": "Story: iftar meal packing test run."
+  },
+  {
+   "id": "s27",
+   "day": 27,
+   "title": "Ramadan countdown",
+   "ar": "ستوري العد التنازلي لرمضان: حفظ وجبات الإفطار بدرجة حرارة آمنة حتى التقديم.",
+   "en": "Story: iftar meals kept at a safe temperature until serving."
+  },
+  {
+   "id": "s28",
+   "day": 28,
+   "title": "Ramadan countdown",
+   "ar": "ستوري استفتاء وعد تنازلي: «أهم شي في إعاشة رمضان؟ التوقيت / التنوع».",
+   "en": "Story: poll: «أهم شي في إعاشة رمضان؟ التوقيت / التنوع»."
+  },
+  {
+   "id": "s29",
+   "day": 29,
+   "title": "Ramadan countdown",
+   "ar": "ستوري العد التنازلي لرمضان: تحميل وجبات الإفطار المغلّفة للتوصيل.",
+   "en": "Story: packed Iftar meals loaded for delivery."
+  },
+  {
+   "id": "s30",
+   "day": 30,
+   "title": "Team spotlight",
+   "ar": "ستوري: التعريف بأحد أفراد الفريق.",
+   "en": "Story: team member spotlight."
+  },
+  {
+   "id": "s31",
+   "day": 31,
+   "title": "Repost: this week's post",
+   "ar": "ستوري: إعادة نشر بوست الشركاء.",
+   "en": "Story: repost the partners post."
+  }
+ ]
+}
